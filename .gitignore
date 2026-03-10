@@ -1,0 +1,15 @@
+# environment variables
+.env
+.env.local
+
+# node
+node_modules
+
+# next build
+.next
+
+# playwright sessions
+.sessions
+
+# logs
+*.log
